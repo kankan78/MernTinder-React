@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 const NavBar = () => {
     return (
         <div className="navbar bg-base-300 shadow-sm">
@@ -17,13 +19,12 @@ const NavBar = () => {
                     tabIndex="-1"
                     className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
                     <li>
-                    <a className="justify-between">
-                        Profile
-                        <span className="badge">New</span>
-                    </a>
+                        <a className="justify-between">
+                            Profile
+                            <span className="badge">New</span>
+                        </a>
                     </li>
-                    <li><a>Settings</a></li>
-                    <li><a>Logout</a></li>
+                    <li><Link to={"/login"}>Login</Link></li>
                 </ul>
                 </div>
             </div>
